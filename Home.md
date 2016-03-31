@@ -1,1 +1,3 @@
 Welcome to the airs-csv wiki!
+
+AIRS CSV provides a simple way to transfer AIRS resource data.  The various file examples are located in the [code area](https://github.com/airsalliance/airs-csv/tree/v4.0.0-rc.1/AIRS_csv) of this github repository.  It follows the same [data model](https://github.com/airsalliance/lov/blob/master/doc/airs_vocabulary.png) as the AIRS JSON, XML, and LOV.  Definitions of each field are available [here](http://ontorule-project.eu/parrot/parrot?&mimetype=default&profile=technical&language=en&documentUri=https://raw.githubusercontent.com/airs-linked-data/lov/latest/src/airs_vocabulary.ttl#) but better CSV specific documentation should be posted in this wiki.  
